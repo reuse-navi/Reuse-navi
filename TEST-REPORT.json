@@ -1,0 +1,40 @@
+{
+  "pages": 18,
+  "layout_checks": [
+    {
+      "width": 320,
+      "pages": 18,
+      "horizontal_overflow": false
+    },
+    {
+      "width": 390,
+      "pages": 18,
+      "horizontal_overflow": false
+    },
+    {
+      "width": 768,
+      "pages": 18,
+      "horizontal_overflow": false
+    },
+    {
+      "width": 1280,
+      "pages": 18,
+      "horizontal_overflow": false
+    }
+  ],
+  "local_links_checked": 218,
+  "external_unique_urls_not_rechecked": 7,
+  "category_counts": {
+    "すべて": 17,
+    "基礎知識": 4,
+    "衣類ケア": 5,
+    "仕組み": 3,
+    "環境": 3,
+    "利用条件": 2
+  },
+  "search": "passed",
+  "faq": "passed",
+  "javascript_errors": [],
+  "method": "Chromium set_content with local CSS inlined; no real device or file navigation; local hrefs separately checked",
+  "noindex_all": true
+}

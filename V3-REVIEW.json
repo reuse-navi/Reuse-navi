@@ -1,0 +1,18 @@
+{
+  "version": "V3 local review",
+  "date": "2026-12-15",
+  "pages": 18,
+  "articles": 17,
+  "internal_links_checked": 236,
+  "broken_internal_links": [],
+  "noindex_all": true,
+  "browser_tests": "not rerun; V2 report is historical",
+  "sources": {
+    "verified_article_body_sources": 15,
+    "editorial_articles": 2,
+    "old_komehyo_home_visit_url": "unavailable in research tool; replaced with verified official FAQ",
+    "brandear": "official search result only; provisional",
+    "fee_conditions": "unverified"
+  },
+  "repository_writes": false
+}
