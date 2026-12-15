@@ -1,2 +1,2 @@
-REUSE NAVI 非公開確認用 v2
-ZIPを展開してindex.htmlを開く。全17記事・18 HTMLページ。広告・解析・外部公開なし。全ページnoindex,nofollow。Chromiumで320/390/768/1280pxを検証（HTML/CSSを読み込ませる方式）。実機・実際のリンク遷移・外部出典の再確認は未実施。詳細はTEST-REPORT.json。
+REUSE NAVI V3 確認用（ローカル版）
+17記事・18 HTMLページ。広告・アクセス解析なし。全ページnoindex維持。TEST-REPORT.jsonはV2当時のテスト結果、V3-REVIEW.jsonは今回の静的検証。V3のブラウザ再テストは未実施。GitHubへの反映なし。
